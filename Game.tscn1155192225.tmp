@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bk6yivva7otiy"]
+
+[ext_resource type="Script" uid="uid://yqg0o4xo8p2n" path="res://scripts/Game.gd" id="1_ibkli"]
+
+[node name="Game" type="Control" unique_id=745982744]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1020.0
+offset_bottom = 795.0
+script = ExtResource("1_ibkli")

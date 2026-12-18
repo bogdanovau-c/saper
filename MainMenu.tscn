@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bovbhqqkauuj4"]
+
+[ext_resource type="Script" uid="uid://5hnpavnudrci" path="res://scripts/GameMenu.gd" id="1_yqorp"]
+
+[node name="MainMenu" type="Control" unique_id=1365804952]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1025.0
+offset_bottom = 798.0
+script = ExtResource("1_yqorp")

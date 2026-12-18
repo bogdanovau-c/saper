@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://lf5tsvmrr6ig"]
+
+[ext_resource type="Script" uid="uid://degjus4n4f8hd" path="res://scripts/RulesMenu.gd" id="1_r8tmu"]
+
+[node name="RulesMenu" type="Control" unique_id=708686141]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1029.0
+offset_bottom = 796.0
+script = ExtResource("1_r8tmu")

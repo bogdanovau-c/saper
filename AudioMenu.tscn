@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dgcvuipq0fct6"]
+
+[ext_resource type="Script" uid="uid://b1ssiw3o75kir" path="res://scripts/AudioMenu.gd" id="1_nks4w"]
+
+[node name="AudioMenu" type="Control" unique_id=1451703629]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1026.0
+offset_bottom = 803.0
+script = ExtResource("1_nks4w")
